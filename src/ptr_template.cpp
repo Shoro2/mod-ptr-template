@@ -1,4 +1,5 @@
 #include "ptr_template_loader.h"
+#include "WorldConfig.h"
 
 using namespace Acore::ChatCommands;
 
